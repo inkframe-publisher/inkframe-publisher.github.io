@@ -8,17 +8,17 @@
 </head>
 <body>
 <h1>Privacy Policy: Inkframe Studio Publisher</h1>
-<p>Last updated: December 28, 2026</p>
-<p>Inkframe Studio Publisher ("the app") is a private tool that Inkframe Studio ("we") uses to publish its own videos to social media accounts it owns or manages. The app has no public sign-up and does not offer accounts to other people. It runs on a computer that we control.</p>
+<p>Last updated: December 31, 2026</p>
+<p>Inkframe Studio Publisher ("the app") is a private tool that Inkframe Studio ("we") uses to publish its own videos to social media accounts it owns or manages. The app has no public sign-up and does not offer accounts to other people. It runs on a computer that we control and on a private server that we rent from Railway, so that planned Instagram posts can go out while the computer is off.</p>
 
 <h2>What data the app processes</h2>
 <table>
 <tr><th>Data</th><th>Why</th><th>Where it is kept</th></tr>
-<tr><td>Username and account ID of each connected account</td><td>To make sure a video goes to the right account</td><td>Settings files on our computer</td></tr>
-<tr><td>Access tokens and similar sign-in keys for connected accounts</td><td>To publish with the account owner's permission</td><td>Windows Credential Manager on our computer. They are not kept in project files or shared with other people</td></tr>
+<tr><td>Username and account ID of each connected account</td><td>To make sure a video goes to the right account</td><td>Settings files on our computer, and the settings of our private server</td></tr>
+<tr><td>Access tokens and similar sign-in keys for connected accounts</td><td>To publish with the account owner's permission</td><td>Windows Credential Manager on our computer. The Instagram access tokens are also kept as protected settings of our private server. They are not kept in project files or shared with other people</td></tr>
 <tr><td>Number of posts made through the Instagram API in the last 24 hours</td><td>To stay within Instagram's limit</td><td>Read when needed, not stored</td></tr>
-<tr><td>Our videos, captions and settings such as the AI label</td><td>To create the post</td><td>On our computer, and on the platform once posted</td></tr>
-<tr><td>Publishing history: time, video, account, status, post ID and link, a fingerprint of the video file, and any error message</td><td>To avoid posting twice and to fix problems</td><td>A log file on our computer</td></tr>
+<tr><td>Our videos, captions and settings such as the AI label</td><td>To create the post</td><td>On our computer, and on the platform once posted. For Instagram, also in our private storage at Railway until the post is out</td></tr>
+<tr><td>Publishing history: time, video, account, status, post ID and link, a fingerprint of the video file, and any error message</td><td>To avoid posting twice and to fix problems</td><td>A log file on our computer. For Instagram posts, also a database on our private server, for about 90 days</td></tr>
 </table>
 <p>If Meta asks for the app secret while an account is being connected, it is used once for that check and not stored.</p>
 
@@ -33,7 +33,8 @@
 <h2>Who receives data</h2>
 <ul>
 <li><strong>Meta (Instagram)</strong> receives the video, caption, settings and access token when we publish to Instagram. See <a href="https://www.facebook.com/privacy/policy/">Meta's privacy policy</a>.</li>
-<li><strong>Cloudflare</strong> carries the video file to Instagram through a temporary web address with a long random name. The address closes when Instagram has finished with the file or the upload has failed. While it is open, anyone who has the exact address could view that video. No tokens or account data are sent through it. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</li>
+<li><strong>Railway</strong> hosts our private server and private storage. It holds the Instagram access tokens, and the videos, covers and captions of planned Instagram posts. Instagram fetches a video from there through a signed link that expires. While the link is valid, anyone who has the exact address could view that video. See <a href="https://railway.com/legal/privacy">Railway's privacy policy</a>.</li>
+<li><strong>Cloudflare</strong> is our reserve. If we use it, it carries the video file to Instagram through a temporary web address with a long random name. The address closes when Instagram has finished with the file or the upload has failed. While it is open, anyone who has the exact address could view that video. No tokens or account data are sent through it. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</li>
 <li><strong>Google (YouTube)</strong> receives videos and their details when we publish to YouTube through YouTube API Services. See the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be removed in the <a href="https://myaccount.google.com/connections">Google account settings</a>.</li>
 <li><strong>Buffer</strong> receives videos and captions that we publish to <strong>TikTok</strong>. See <a href="https://buffer.com/legal#privacy-policy">Buffer's</a> and <a href="https://www.tiktok.com/legal/privacy-policy">TikTok's</a> privacy policies.</li>
 </ul>
@@ -43,7 +44,7 @@
 <p>Access tokens are kept until the account is disconnected. Account details and the publishing history are kept while we use the app, or until deletion is requested. A video sent to Instagram but not published expires there after 24 hours.</p>
 
 <h2>Security</h2>
-<p>Tokens are stored in the credential storage of the operating system and sent only over encrypted connections to the platform they belong to. Every public post needs approval from us.</p>
+<p>Tokens are stored in the credential storage of the operating system and in the protected settings of our private server, which has no public address. They are sent only over encrypted connections to the platform they belong to. Every public post needs approval from us.</p>
 
 <h2 id="data-deletion">Data deletion instructions</h2>
 <p>Anyone whose account is or was connected to the app can have its data deleted:</p>
@@ -51,7 +52,7 @@
 <li><strong>Remove the app's access.</strong> In Meta Business Suite, open the settings of the business portfolio, find the connected apps, and remove Inkframe Studio Publisher. This stops the access token from working.</li>
 <li><strong>Ask us to delete the stored data.</strong> To do so, send a direct message on Instagram to <a href="https://www.instagram.com/justblamegreg/">@justblamegreg</a> or <a href="https://www.instagram.com/thebadinkling/">@thebadinkling</a>. Write "Data deletion request" and give the username of the connected account. Please do not send passwords or other sensitive information.</li>
 </ol>
-<p>After confirming that the request comes from the account owner, we delete the access token, the account's username and ID, and its publishing history from our computer within 30 days, and reply when it is done.</p>
+<p>After confirming that the request comes from the account owner, we delete the access token, the account's username and ID, and its publishing history from our computer and our private server within 30 days, and reply when it is done.</p>
 <p>Posts that are already public stay on Instagram until the account owner deletes them there. If you have never connected an account, the app holds no data about you.</p>
 
 <h2>Children</h2>
